@@ -140,11 +140,6 @@ In this project, we developed a complete pipeline to:
 
 ---
 
-## 📚 Reference
-
-This project is based on EEG signal analysis for BCI systems using MI and SSVEP paradigms. :contentReference[oaicite:0]{index=0}
-
----
 
 ## ⭐ Why This Project Matters
 
